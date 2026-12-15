@@ -1,0 +1,39 @@
+/* Design system ligero: tokens. Cambiar aquí cambia toda la app. */
+:root {
+  color-scheme: dark;
+  /* Color */
+  --c-fondo: #0f1115;
+  --c-superficie: #191c22;
+  --c-superficie-2: #232730;
+  --c-borde: #2e3340;
+  --c-texto: #eef0f4;
+  --c-texto-suave: #9aa1ae;
+  --c-primario: #6a4cff; /* violeta: no se confunde con trabajo ni descanso; 5:1 con blanco (AA) */
+  --c-primario-texto: #ffffff;
+  --c-trabajo: #2fbf71; /* verde */
+  --c-descanso: #3d9bff; /* azul */
+  --c-peligro: #ff4d5e;
+  --c-exito: #3ccf7a;
+  /* Tipografía */
+  --f-familia: system-ui, -apple-system, "Segoe UI", Roboto, sans-serif;
+  --f-cifras: ui-monospace, "SF Mono", "Roboto Mono", monospace;
+  --f-xs: 0.8rem;
+  --f-s: 0.9rem;
+  --f-m: 1rem;
+  --f-l: 1.25rem;
+  --f-xl: 1.6rem;
+  --f-reloj: clamp(4.5rem, 26vw, 9rem);
+  /* Espaciado (escala de 4 px) */
+  --e-1: 4px;
+  --e-2: 8px;
+  --e-3: 12px;
+  --e-4: 16px;
+  --e-5: 24px;
+  --e-6: 32px;
+  /* Forma */
+  --r-s: 8px;
+  --r-m: 12px;
+  --r-l: 20px;
+  --r-pill: 999px;
+  --alto-toque: 44px; /* mínimo táctil recomendado */
+}

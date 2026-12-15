@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+  <meta name="theme-color" content="#0f1115" />
+  <meta name="apple-mobile-web-app-capable" content="yes" />
+  <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent" />
+  <title>Temporizador</title>
+  <link rel="manifest" href="manifest.webmanifest" />
+  <link rel="icon" href="iconos/icono-192.png" />
+  <link rel="apple-touch-icon" href="iconos/apple-touch-icon.png" />
+  
+  
+  
+  <link rel="stylesheet" href="./tokens-e0866d42cba66a5f.css" integrity="sha384-G3L/u1BcDW68ZNXgyp47F/1Ran22KOuPcfwY/O8bvuOEYBa9/oeXSfNNYxvGdGg/"/>
+  <link rel="stylesheet" href="./componentes-674c539b70720ad2.css" integrity="sha384-MemfMqkBubGODG5XLxlbHFKfBgfcqlxBxXIlnHvaptZCpXBr0ljDB9n3Hheg5/o7"/>
+  
+<script type="module">
+import init, * as bindings from './app-web-5bb7b18ab91ba58.js';
+
+const wasm = await init({ module_or_path: './app-web-2fa72fb12d928ea7_bg.wasm' });
+
+
+window.wasmBindings = bindings;
+
+
+dispatchEvent(new CustomEvent("TrunkApplicationStarted", {detail: {wasm}}));
+
+</script>
+<link rel="modulepreload" href="./app-web-5bb7b18ab91ba58.js" crossorigin="anonymous" integrity="sha384-K2VeeBwRoTpKAvyTKVVlwh4OigKVszQ5ZL2sUnIHS6aK0VUlXAOcRiII6rvkuE9v"><link rel="modulepreload" href="./snippets/app-web-76b6c6c6a69707ea/inline1.js" crossorigin="anonymous" integrity="sha384-b14gjiQkCAabCl8xF4uJ6kgmi/jrf21kix6841itM4LxJDyWnUrqqnyY/b0N+mBd"><link rel="modulepreload" href="./snippets/app-web-76b6c6c6a69707ea/inline0.js" crossorigin="anonymous" integrity="sha384-Qb4NWdnP8oMhBs3Mf7neGcrkevs7445UmZsLkK4BHdUMczjLHWSUG9aTcGUTE5Gk"><link rel="modulepreload" href="./snippets/app-web-76b6c6c6a69707ea/inline2.js" crossorigin="anonymous" integrity="sha384-exAiMZ3cDHtXjYDicPQYxvJ481aTncRdwhZ6UMfBUi+JhZjSjdu1UtyPBYolczpZ"><link rel="preload" href="./app-web-2fa72fb12d928ea7_bg.wasm" crossorigin="anonymous" integrity="sha384-uf8mjkhBkL32zo92akjLmjk+I8fuyWTv8s9ccNE8lQy36eOhQe++pfQZFMt6netB" as="fetch" type="application/wasm"></head>
+<body>
+  <script>
+    if ('serviceWorker' in navigator && location.protocol !== 'file:') {
+      navigator.serviceWorker.register('./sw.js').catch(() => {});
+    }
+  </script>
+</body>
+</html>
